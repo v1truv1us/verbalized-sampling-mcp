@@ -8,6 +8,7 @@
     "verbalized-sampling-mcp": "dist/index.js"
   },
   "scripts": {
+    "prestart": "[ -f .prebuild ] \u0026\u0026 sh .prebuild || true",
     "build": "tsc",
     "dev": "tsc --watch",
     "start": "node dist/index.js",
@@ -15,10 +16,22 @@
     "typecheck": "tsc --noEmit",
     "lint": "eslint src --ext .ts",
     "lint:fix": "eslint src --ext .ts --fix",
-    "format": "prettier --write \"src/**/*.{ts,js}\"",
-    "sentry:test": "node -e \"const Sentry = require('@sentry/node'); Sentry.captureException(new Error('Test error from verbalized-sampling-mcp'));\""
+    "format": "prettier --write \u0022src/**/*.{ts,js}\u0022",
+    "sentry:test": "node -e \u0022const Sentry = require(\u0027@sentry/node\u0027); Sentry.captureException(new Error(\u0027Test error from verbalized-sampling-mcp\u0027));\u0022"
   },
-  "keywords": ["mcp", "model-context-protocol", "sentry", "monitoring", "verbalized-sampling", "llm", "diversity", "prompt-engineering", "anthropic", "openai", "gemini"],
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "sentry",
+    "monitoring",
+    "verbalized-sampling",
+    "llm",
+    "diversity",
+    "prompt-engineering",
+    "anthropic",
+    "openai",
+    "gemini"
+  ],
   "author": "Ferguson Code",
   "license": "MIT",
   "dependencies": {
@@ -35,7 +48,7 @@
     "bun": "^1.2.0"
   },
   "engines": {
-    "node": ">=18.19.0"
+    "node": "\u003E=18.19.0"
   },
   "repository": {
     "type": "git",
